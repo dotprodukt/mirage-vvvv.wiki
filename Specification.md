@@ -1,1 +1,1 @@
-[[Scene Graph|spec-scene]]
+[[Scene Graph|Scene-Graph-Specification]]
