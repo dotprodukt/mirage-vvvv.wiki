@@ -1,1 +1,5 @@
-[[Scene Graph|Scene-Graph-Specification]]
+[[Scene Graph|Scene-Graph-Specification]]  
+[[Material Model|Material-Specification]]  
+[[Shading Model|Shading-Specification]]  
+[[Lighting Model|Lighting-Specification]]  
+[[Reference Material|Reference-Material]]  
